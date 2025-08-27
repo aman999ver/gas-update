@@ -1,0 +1,27 @@
+{
+  "short_name": "Genius Apps",
+  "name": "Genius Apps Solutions",
+  "description": "Leading software development company in Nepal specializing in custom web applications, mobile apps, cloud solutions, AI/ML, and digital transformation.",
+  "icons": [
+    {
+      "src": "logo.png",
+      "sizes": "64x64 32x32 24x24 16x16",
+      "type": "image/png"
+    },
+    {
+      "src": "logo.png",
+      "type": "image/png",
+      "sizes": "192x192"
+    },
+    {
+      "src": "logo.png",
+      "type": "image/png",
+      "sizes": "512x512"
+    }
+  ],
+  "start_url": ".",
+  "display": "standalone",
+  "theme_color": "#05a8c0",
+  "background_color": "#ffffff",
+  "orientation": "portrait-primary"
+}
